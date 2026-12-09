@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Мой ход — личная история, хронология шахмат, разбор партии Пола Морфи и викторина.">
+  <meta name="theme-color" content="#f8f5eb">
+  <title>Мой ход — история шахмат</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><span aria-hidden="true">♞</span> Мой ход</a>
+      <nav aria-label="Разделы сайта">
+        <a href="#about">Обо мне</a>
+        <a href="#history">История шахмат</a>
+        <a href="#game">Люди и партии</a>
+        <a href="#quiz">Викторина</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">Мой ход</h1>
+        <p>Моё знакомство с шахматами и история игры, которая менялась веками.</p>
+        <a class="button primary" href="#history">К истории шахмат</a>
+      </div>
+      <figure class="board-frame">
+        <div class="board" id="hero-board" aria-hidden="true"></div>
+        <figcaption class="sr-only">Шахматная доска после ходов 1. e4 e5 2. Nf3 Nc6.</figcaption>
+      </figure>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <!-- Здесь можно поставить фото автора и заменить текст личной историей. -->
+        <div class="portrait"><span aria-hidden="true">♘</span>Место для фото</div>
+        <div>
+          <h2 id="about-title">Обо мне</h2>
+          <p>Здесь появятся моё имя или ник и рассказ о том, как я познакомился с шахматами.</p>
+          <h3>Моя первая партия</h3>
+          <p>Место для истории о первой партии и самом запомнившемся моменте за доской.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="history" aria-labelledby="history-title">
+      <h2 id="history-title">Как менялась игра</h2>
+      <ol class="timeline">
+        <li><span class="period">Около VI века</span><h3>Чатуранга</h3><p>Одного из ранних предшественников шахмат связывают с Индией. В чатуранге фигуры напоминали части армии: пехоту, конницу, слонов и колесницы.</p></li>
+        <li><span class="period">Средние века</span><h3>Шатрандж</h3><p>Через Персию игра распространилась в арабском мире, где получила название «шатрандж». Позднее её разновидности стали известны в Европе.</p></li>
+        <li><span class="period">Конец XV века</span><h3>Новые правила</h3><p>В Европе ферзь и слон получили дальние ходы. Ферзь стал самой подвижной фигурой, а атаки могли развиваться гораздо быстрее.</p></li>
+        <li><span class="period">1886 год</span><h3>Первый чемпион мира</h3><p>Вильгельм Стейниц победил Иоганна Цукерторта в матче, который считается первым официальным чемпионатом мира по шахматам.</p></li>
+        <li><span class="period">1924 год</span><h3>Основание ФИДЕ</h3><p>В Париже учредили Международную шахматную федерацию. Одной из её задач стало объединение правил игры.</p></li>
+        <li><span class="period">1997 год</span><h3>Победа Deep Blue</h3><p>Компьютер IBM выиграл матч из шести партий у действующего чемпиона мира Гарри Каспарова. Сегодня в шахматы можно играть и с программой, и с соперником через интернет.</p></li>
+      </ol>
+    </section>
+
+    <section class="section game" id="game" aria-labelledby="game-title">
+      <div class="wrap">
+        <h2 id="game-title">Люди и партии</h2>
+        <div class="players">
+          <article><h3>Пол Морфи</h3><p>Его «Оперная партия» показывает, как открытая линия и согласованная работа фигур позволяют поставить мат после жертвы ферзя.</p></article>
+          <article><h3>Вильгельм Стейниц</h3><p>Первый официальный чемпион мира уделял особое внимание позиционной игре. Перед атакой он стремился накопить небольшие преимущества.</p></article>
+          <article><h3>Гарри Каспаров</h3><p>В 1996 году выиграл первый матч у Deep Blue. Через год улучшенная версия компьютера победила в матче-реванше.</p></article>
+        </div>
+        <div class="game-layout">
+          <figure class="board-frame">
+            <div class="board" id="game-board" role="img" aria-label="Позиция в Оперной партии"></div>
+          </figure>
+          <div class="game-copy">
+            <p class="period">Париж · 1858</p>
+            <h3>Оперная партия</h3>
+            <p>Белыми играет Морфи. Его соперники — герцог Брауншвейгский и граф Изуар. Посмотри, как белые освобождают линию d для ладьи.</p>
+            <p class="move-caption" id="game-caption" aria-live="polite">После 15…Nxd7 белые начинают комбинацию.</p>
+            <div class="controls" aria-label="Ходы партии" role="group">
+              <button class="button" id="previous-move" type="button" disabled>Назад</button>
+              <button class="button primary" id="next-move" type="button">Следующий ход</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="quiz" aria-labelledby="quiz-title">
+      <div class="quiz-panel">
+        <h2 id="quiz-title">Мини-викторина</h2>
+        <noscript><p>Для викторины и показа ходов включи JavaScript.</p></noscript>
+        <div id="quiz-content" hidden>
+          <p class="period" id="quiz-progress"></p>
+          <h3 id="quiz-question" tabindex="-1"></h3>
+          <div id="quiz-options" class="options" role="group" aria-labelledby="quiz-question"></div>
+          <p class="quiz-feedback" id="quiz-feedback" role="status"></p>
+          <button class="button primary" id="quiz-next" type="button" hidden>Дальше</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="sources">
+    <div class="wrap">
+      <h2>Источники</h2>
+      <ul class="sources">
+        <li><a href="https://www.metmuseum.org/exhibitions/listings/2011/the-game-of-kings-medieval-ivory-chessmen-from-the-isle-of-lewis/exhibition-blog/game-of-kings/blog/shah-mat">Метрополитен-музей о шатрандже</a></li>
+        <li><a href="https://chess.hksapientia.org/en/history/origins-of-chess/">Истоки шахмат и изменение правил</a></li>
+        <li><a href="https://his.fide.com/2026/05/08/chess-in-the-19th-century-milestones-of-1886/">ФИДЕ о чемпионате 1886 года</a></li>
+        <li><a href="https://www.fide.com/about-fide/">История ФИДЕ</a></li>
+        <li><a href="https://www.ibm.com/history/deep-blue">История Deep Blue от IBM</a></li>
+        <li><a href="https://www.optichess.com/learn/opera-game/">Запись и разбор Оперной партии</a></li>
+      </ul>
+      <a href="#top">К началу страницы</a>
+    </div>
+  </footer>
+</body>
+</html>
